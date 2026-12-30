@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Security GRC application</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="How Meghna Prakash's experience fits Program Manager, Security GRC at Anthropic.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&family=Source+Sans+3:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="../style.css">
+</head><body>
+<nav aria-label="Main"><div class="in"><a href="../index.html"><b>Meghna Prakash</b></a><a href="#fit">Role fit</a><a href="#grc-workflow">GRC workflow</a><a href="#carry-over">What carries over</a><a href="#plan">My approach</a><a href="#contact">Contact</a></div></nav>
+<main><header class="head band"><div class="in"><p class="who">Meghna Prakash, for Program Manager, Security GRC at Anthropic</p>
+<h1>I have run audit readiness across a whole company, and I want to do it for security</h1>
+<p class="lede">At LionsBot, a robotics startup company, I took ten business functions through an ISO external audit covering three standards. I built the coordination process, did the ground-level work, represented management on the day, and then set up a process that keeps documents ready.</p>
+<div class="cta"><a class="btn" href="../index.html#iso-audit">Read the ISO audit case study</a><a class="btn o" href="#grc-workflow">See my GRC workflow</a><a class="btn o" href="../index.html">See my full portfolio</a></div>
+<div class="facts even"><div class="fig">0<small>major non-conformities</small></div><div class="fig">3<small>ISO standards covered</small></div><div class="fig">10<small>business functions, none reporting to me</small></div><div class="fig">~81<small>management documents brought up to date</small></div></div></div></header>
+<section class="band" id="fit"><div class="in">
+<h2>How my work maps to the qualifications</h2>
+<p class="sub">Each line is a qualification from the job description, with the project that supports it.</p>
+<table class="stack"><thead><tr><th scope="col">The role asks for</th><th scope="col">What I have done</th><th scope="col">Evidence</th></tr></thead><tbody>
+<tr><th scope="row">Supporting a compliance or audit team</th><td>Drove readiness for an external audit against ISO 9001, 14001 and 45001, ran internal audit work and site inspections, and represented management on the day.</td><td><a href="../index.html#iso-audit">ISO audit</a></td></tr>
+<tr><th scope="row">Cross-functional projects and longer-running programs</th><td>Led three programs that each spanned about ten business functions, without line authority over any of them.</td><td><a href="../index.html#ecovadis">EcoVadis</a>, <a href="../index.html#notion-ai">Notion</a></td></tr>
+<tr><th scope="row">Improving how a team plans, takes in and delivers work</th><td>Set up owners, review dates, reminders and revision approval, so document upkeep does not wait for an audit.</td><td><a href="../index.html#after-audit">After the audit</a></td></tr>
+<tr><th scope="row">Data quality and metrics on complex work</th><td>Agreed a data scope with a specialist consultant so that every product figure could be traced to a source, and reported rollout, training and AI evaluation results through dashboards.</td><td><a href="../index.html#traceable-data">Traceable data</a></td></tr>
+<tr><th scope="row">Using LLMs to automate workflows</th><td>Built a GRC intake workflow with Claude, in which Claude drafts each record, code checks it and a person decides. Also built an LLM-assisted pipeline that turned 4,438 records of AI security incident text into structured fields. It now feeds 11 tested models and a working control review tool.</td><td><a href="#grc-workflow">GRC workflow</a>, <a href="../index.html#ai-security">AI security incidents</a></td></tr>
+<tr><th scope="row">Influence without authority, and clear writing</th><td>Aligned ten functions and a production team on scope and deadlines without line authority. Co-authored a peer-reviewed paper.</td><td><a href="../index.html#ifa-research">Published research</a></td></tr>
+<tr><th scope="row">Project management tools</th><td>Notion as the tracker and knowledge base across ten functions. Also Asana, Smartsheet, Excel, Power BI and Tableau.</td><td><a href="../index.html#notion-ai">Notion</a></td></tr>
+<tr><th scope="row">Familiarity with GRC frameworks</th><td>Hands-on with three ISO management system standards. I have not yet run SOC 2, ISO 27001 or SOX, and I show what carries over.</td><td><a href="#carry-over">What carries over</a></td></tr>
+<tr><th scope="row">Setting up an operating model from scratch</th><td>Set up the process for coordinating the audit across ten functions, then built the upkeep process that follows it.</td><td><a href="../index.html#iso-audit">ISO audit</a></td></tr>
+<tr><th scope="row">Rolling out new processes or tools</th><td>Rolled out Notion across ten business functions, and moved a branch team to a new CRM without stopping customer service.</td><td><a href="../index.html#sdms">SDMS migration</a></td></tr>
+</tbody></table>
+</div></section>
+
+<section class="band" id="grc-workflow"><div class="in"><h2>A GRC intake workflow I built with Claude</h2>
+<p class="sub">Security teams receive problems, exception requests and audit evidence as informal messages. This workflow turns them into a register with owners, dates and a decision trail.</p>
+<ol class="steps" style="margin-top:26px"><li><b>Message</b>A problem, request or piece of evidence arrives as plain text.</li><li><b>Claude drafts</b>It proposes a type, control area, owner, severity and due date, and quotes the message.</li><li><b>Code checks</b>Fixed rules flag missing owners, dates and approvers.</li><li class="on"><b>A person decides</b>Approve, correct or send back. Every decision is logged.</li><li><b>Register and report</b>Code calculates the status figures, so none of them are generated text.</li></ol>
+<div class="cta"><a class="btn" href="https://github.com/meghna25-d/grc-intake-desk">See the project on GitHub</a></div>
+<div style="margin-top:34px"><h3 style="font-size:26px">Why I built it</h3><p style="margin-top:8px">ISO work taught me how much depends on clear ownership. Security compliance depends on it too. "Can we skip MFA until March?" is really an exception request, so it needs an owner, an approver and an end date. In this workflow, an exception with no named approver cannot be registered.</p></div>
+<h3 style="margin-top:38px;font-size:26px">What testing it taught me</h3>
+<div class="three" style="margin-top:20px"><div><h3>Vague rules cause errors</h3><p>On 20 practice messages, Claude agreed with the labels on severity for 16. After the definition was made clearer, it agreed on all 20.</p></div><div><h3>People accept ready-made answers</h3><p>On 10 new messages, my own labels matched Claude's on 31 of 50 fields. When I reviewed its drafts, I kept 49 of 50. A real rollout needs blind spot checks.</p></div><div><h3>A report can hide work</h3><p>An auditor request had been closed automatically, and items sent back to the sender had disappeared. Both now show in the report.</p></div></div>
+<p class="note" style="margin-top:30px">All 30 messages are invented, and no company data is used. This is a small test of how the workflow behaves, not proof of its accuracy. Claude wrote the code. I labeled the messages, chose to adopt the clearer severity rule, and made and recorded the review decisions.</p>
+</div></section>
+
+<section class="band" style="background:var(--tint)"><div class="in"><h2>What my other projects bring to GRC</h2><div class="three" style="margin-top:26px"><div><h3>Evidence quality</h3><p>I am flexible about scope and firm about traceability. I would hold control evidence to the same line. <a href="../index.html#traceable-data">See the project</a></p></div><div><h3>Checking AI output</h3><p>If Claude helps test controls, someone has to define a good answer, check that it traces to a source and respect access boundaries. I have done a version of that inside a company. <a href="../index.html#notion-ai">See the project</a></p></div><div><h3>LLM-assisted records</h3><p>My incident pipeline keeps evidence attached and separates what the model suggests from what a person has confirmed. <a href="../index.html#ai-security">See the project</a></p></div><div><h3>Getting a response</h3><p>When teams ignore a control request, I look at the channel and the messenger before I send another reminder. <a href="../index.html#service-delivery">See the project</a></p></div><div><h3>Measuring adoption</h3><p>Issuing a control is like handing out a supplement. What counts is whether people still follow it 180 days later. <a href="../index.html#ifa-research">See the project</a></p></div><div><h3>Handling exceptions</h3><p>Set a clear priority rule, keep the decision-maker informed, and send exceptions to the person with authority to approve them. <a href="../index.html#kerala-floods">See the project</a></p></div></div></div></section><div class="band"><div class="in"><section class="sec full" id="carry-over"><h2>What carries over to Security GRC</h2>
+<p>The standards I worked with cover quality, environment and safety. ISO 27001 is a security standard with its own risk assessment and controls, and I would be learning those. Its management system requirements share a common structure with the three I have worked under, and that part I have run.</p>
+<table class="stack"><thead><tr><th scope="col">ISO 27001:2022 clause</th><th scope="col">What I did under ISO 9001, 14001 and 45001</th></tr></thead><tbody>
+<tr><th scope="row">5.3 Roles and responsibilities</th><td>Named an accountable owner for each document and action</td></tr>
+<tr><th scope="row">7.5 Documented information</th><td>Brought about 81 documents up to date, then set up review dates and revision approval</td></tr>
+<tr><th scope="row">9.2 Internal audit</th><td>Carried out internal audit activities and site inspections before the external audit</td></tr>
+<tr><th scope="row">10.2 Nonconformity and corrective action</th><td>Tracked corrective actions to closure and closed audit findings on time</td></tr></tbody></table></section>
+
+<section class="sec full" id="plan"><h2>How I would approach the role</h2>
+<p>These are proposals based on the job description. I would test them with program owners before building anything.</p>
+<table class="stack"><thead><tr><th scope="col">Responsibility</th><th scope="col">What I would set up</th></tr></thead><tbody>
+<tr><th scope="row">Operating rhythm</th><td>One register of priorities, owners, dates and risks. A short weekly review by exception, and a monthly program review with leadership.</td></tr>
+<tr><th scope="row">Processes that run themselves</th><td>Claude checks each evidence submission against its request and flags what is missing, out of date or unowned. A person accepts or rejects it, and the decision is logged.</td></tr>
+<tr><th scope="row">Reliable GRC data</th><td>Required owner, status, due date and evidence link on every record, with one agreed definition per status and a regular check for stale entries.</td></tr>
+<tr><th scope="row">Governance and reporting</th><td>A decision and escalation log. A few measures, such as evidence accepted first time, overdue issues by age, and exceptions past expiry.</td></tr>
+<tr><th scope="row">Adoption</th><td>Requirements gathered from the people who submit evidence, then hands-on training that ends with a real task, as I did for Notion.</td></tr>
+<tr><th scope="row">Planning and prioritization</th><td>One calendar of audit dates and team capacity, so conflicts reach program owners early and with options.</td></tr></tbody></table>
+<div class="three" style="margin-top:32px"><div><h3>First 30 days</h3><p>Listen. Map current programs, owners, deadlines and where the data lives. Find what people redo by hand.</p></div><div><h3>By 60 days</h3><p>Run one shared view and one review rhythm. Agree definitions for status and ownership.</p></div><div><h3>By 90 days</h3><p>Pilot one Claude-assisted workflow with human review, measure it against the manual process, and decide whether to expand.</p></div></div></section>
+</div></div></main>
+<footer class="band" id="contact"><div class="in"><h2>Let's talk</h2><p>I'm in Seattle, and glad to walk through any of these projects.</p><p style="margin-top:14px"><a href="mailto:meghna.madhavam@gmail.com">meghna.madhavam@gmail.com</a><br><a href="https://www.linkedin.com/in/meghna-prakash-97a01a229/">linkedin.com/in/meghna-prakash-97a01a229</a></p></div></footer>
+</body></html>
